@@ -1,0 +1,19 @@
+# macOS files
+.DS_Store
+
+# C compiled binaries
+c/statistics
+*.o
+
+# OCaml compiled files
+ocaml/statistics
+*.cmi
+*.cmo
+*.cmx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
